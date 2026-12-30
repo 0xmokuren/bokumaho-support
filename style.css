@@ -26,3 +26,9 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;padding
 @media(max-width:560px){.hero{gap:18px}.hero img{width:88px;height:88px;border-radius:20px}.contact{padding:20px}
 table,tbody,tr,td{display:block}tr:first-child{display:none}tr{margin-bottom:12px;border:1px solid var(--line)}td{border:0}td:first-child{background:var(--soft);font-weight:700}td[data-label]::before{content:attr(data-label);display:block;color:var(--muted);font-size:12px}}
 .nb{white-space:nowrap}
+.lang{flex-basis:100%;justify-content:flex-end;font-size:13px}
+.lang span{color:var(--muted)}
+:lang(ko){word-break:keep-all}
+:lang(ko) body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif}
+@media(min-width:561px){table{table-layout:fixed}th:nth-child(1){width:20%}th:nth-child(2){width:36%}th:nth-child(3){width:21%}}
+@media(max-width:560px){.lang{justify-content:flex-start}}
